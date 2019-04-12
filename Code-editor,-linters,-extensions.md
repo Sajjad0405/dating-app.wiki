@@ -7,7 +7,7 @@
 ```Linting is the process of checking the source code for Programmatic as well as Stylistic errors. This is most helpful in identifying some common and uncommon mistakes that are made during coding. So basically, code linting is used to increase code quality.```
 
 ### Welke linter gebruik ik voor mijn app?
-Voor mijn eigen dating app gebruik ik de JSlint omdat na onderzoek kwam het naar als een linter die niet heel moelijk te gebruik is. Vergeleken met ESlint is JSlint aan te raden voor mensen die nog niet heel veel skills hebben.
+Voor mijn eigen dating app gebruik ik de ESLint omdat na onderzoek kwam het naar als een linter die wel iets moelijker te gebruiken is maar je kon tot veel meer details je code regels instellen. Vergeleken met ESlint is JSlint aan te raden voor mensen die nog niet heel veel skills hebben.
 
 
 ### Code editor
@@ -17,9 +17,23 @@ Als eerste, ben ik sinds deze week geswitched naar een andere code editor. Namel
 ### Extensions
 
 Omdat ik nog niet heel bekend ben met de nieuwe editor (vscode) heb ik niet veel extensions geinstalleerd. Maar hieronder is een lijst van de extensions die na onderzoek handig bleken te zijn:
-1) JsLint
+1) EsLint
 2) Beautify
 3) Intellisense
+
+### Mijn regels binnen ESLint
+
+
+![](https://github.com/Sajjad0405/dating-app/blob/master/static/images/rules.PNG)
+
+```indent```
+Indent wordt gebruik om te zorgen dat er altijd of '2' spaties zijn of '4'.
+
+```no-empty-function```
+No empty functions wordt gebruikt om te controleren dat er nooit een lege functie mag staan.
+
+```no-var```
+No var wordt gebruikt om te controleren dat er altijd let of const wordt gebruikt.
 
 
 ### Requirements list van job story

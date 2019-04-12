@@ -1,7 +1,8 @@
 ##Usability tests
 Voor dez project heb ik een aantal usability testen uitgevoerd op mijn app. Hieronder staan een aantal vragen die een aan een aantal studenten hebt gesteld om resultaten uit te halen:
 
-* Wat is je eeste indruk van de website?
+* Wat is je eeste indruk van de website?  
+
 **Persoon 1 (Mark):** Het lijkt geen dating-app. Tenminste het mist nog kleuren en de benodigde stylen die een dating-app vereist.  
 
 **Persoon 2 (Kaan):** Ontbreekt plaatjes, kleuren en de styling
